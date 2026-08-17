@@ -1,0 +1,2 @@
+Multithreading allows multiple tasks to execute concurrently.
+C++ provides powerful tools for system programming.

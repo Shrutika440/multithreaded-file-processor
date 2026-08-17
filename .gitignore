@@ -1,0 +1,18 @@
+# Build files
+*.exe
+*.out
+*.o
+
+# Logs
+*.log
+
+# VS Code
+.vscode/
+
+# Temporary files
+*.tmp
+*.temp
+
+# OS files
+.DS_Store
+Thumbs.db

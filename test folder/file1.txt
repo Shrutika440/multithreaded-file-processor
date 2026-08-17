@@ -1,0 +1,2 @@
+C++ is a powerful programming language.
+I am building a file processing system.
